@@ -1,7 +1,7 @@
 import { type SVGProps } from 'react'
 import { cn } from '@/lib/utils'
 
-export function IconZoom({ className, ...props }: SVGProps<SVGSVGElement>) {
+export function IconGoogle({ className, ...props }: SVGProps<SVGSVGElement>) {
   return (
     <svg
       role='img'
@@ -17,10 +17,9 @@ export function IconZoom({ className, ...props }: SVGProps<SVGSVGElement>) {
       strokeLinejoin='round'
       {...props}
     >
-      <title>Zoom</title>
+      <title>Google</title>
       <path strokeWidth='0' d='M0 0h24v24H0z' fill='none' />
-      <path d='M17.011 9.385v5.128l3.989 3.487v-12z' />
-      <path d='M3.887 6h10.08c1.468 0 3.033 1.203 3.033 2.803v8.196a.991 .991 0 0 1 -.975 1h-10.373c-1.667 0 -2.652 -1.5 -2.652 -3l.01 -8a.882 .882 0 0 1 .208 -.71a.841 .841 0 0 1 .67 -.287z' />
+      <path d='M20.945 11a9 9 0 1 1 -3.284 -5.997l-2.655 2.392a5.5 5.5 0 1 0 2.119 6.605h-4.125v-3h7.945' />
     </svg>
   )
 }
